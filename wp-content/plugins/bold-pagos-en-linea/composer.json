@@ -1,0 +1,25 @@
+{
+    "name": "bold/bold-pagos-en-linea",
+    "description": "Recibe pagos en tu tienda de forma segura con los métodos de pago más usados y con la mejor experiencia para tus clientes.",
+    "type": "wordpress-plugin",
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "BoldPagosEnLinea\\": [
+                "include"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "Bold",
+            "email": "soporte.online@bold.co"
+        }
+    ],
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "woocommerce/qit-cli": "^1.3.3"
+    }
+}

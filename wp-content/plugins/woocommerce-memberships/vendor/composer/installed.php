@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'skyverge/woocommerce-memberships',
+        'pretty_version' => 'dev-master',
+        'version' => 'dev-master',
+        'reference' => '0b38e961c2fc5820d6a6dff15f5ff43032ab5fd0',
+        'type' => 'wordpress-plugin',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => false,
+    ),
+    'versions' => array(
+        'skyverge/wc-plugin-framework' => array(
+            'pretty_version' => '6.2.1',
+            'version' => '6.2.1.0',
+            'reference' => 'bcbf433a783abce508369db6540f3916ef4917f6',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../skyverge/wc-plugin-framework',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'skyverge/woocommerce-memberships' => array(
+            'pretty_version' => 'dev-master',
+            'version' => 'dev-master',
+            'reference' => '0b38e961c2fc5820d6a6dff15f5ff43032ab5fd0',
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'woocommerce/action-scheduler' => array(
+            'pretty_version' => '2.2.5',
+            'version' => '2.2.5.0',
+            'reference' => 'fd7c6b76a7af27d6403ffe39b0963dbd8ce50488',
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../woocommerce/action-scheduler',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);

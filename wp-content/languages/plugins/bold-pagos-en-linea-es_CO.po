@@ -1,0 +1,556 @@
+# Translation of Plugins - Bold pagos en linea - Stable (latest release) in Spanish (Colombia)
+# This file is distributed under the same license as the Plugins - Bold pagos en linea - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-02-14 05:09:08+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: es_CO\n"
+"Project-Id-Version: Plugins - Bold pagos en linea - Stable (latest release)\n"
+
+#: include/BoldSettingModel.php:104
+msgid "La URL de de la imagen es inválida, debe iniciar con el protocolo https:// y a ser posible del dominio de tu negocio online."
+msgstr "La URL de de la imagen es inválida, debe iniciar con el protocolo https:// y a ser posible del dominio de tu negocio online."
+
+#: templates/bold-admin_panel.php:378
+msgid "Puedes agregar los logos en tus páginas con nuestros recursos gráficos"
+msgstr "Puedes agregar los logos en tus páginas con nuestros recursos gráficos"
+
+#: templates/bold-admin_panel.php:404
+msgid "Imagen o logo personalizado"
+msgstr "Imagen o logo personalizado"
+
+#: templates/bold-admin_panel.php:406
+msgid "Configura una imagen que se mostrará en nuestra pasarela. Si no lo haces, usaremos la imagen predeterminada de tu tienda"
+msgstr "Configura una imagen que se mostrará en nuestra pasarela. Si no lo haces, usaremos la imagen predeterminada de tu tienda"
+
+#: templates/bold-admin_panel.php:415 assets/js/bold-media-uploader.js:18
+#: assets/js/bold-media-uploader.js:56
+msgid "Seleccionar imagen"
+msgstr "Seleccionar imagen"
+
+#: include/Components/BoldWidgetElementor.php:47
+msgid "Botón de pagos Bold"
+msgstr "Botón de pagos Bold"
+
+#: include/Components/BoldWidgetElementor.php:161
+msgid "Monto"
+msgstr "Monto"
+
+#: include/Components/BoldWidgetElementor.php:219
+msgid "Estilo del botón"
+msgstr "Estilo del botón"
+
+#: include/Components/BoldButtonBlock.php:68
+msgid "Por favor verifica la configuración"
+msgstr "Por favor verifica la configuración"
+
+#: include/Components/BoldWidgetElementor.php:243 build/index.js:1
+#: src/components/ButtonBlock/index.js:93
+msgid "Tamaño"
+msgstr "Tamaño"
+
+#: include/Components/BoldWidgetElementor.php:209 build/index.js:1
+#: src/components/ButtonBlock/index.js:78
+msgid "Debe ser una URL válida que comience con https://"
+msgstr "Debe ser una URL válida que comience con https://"
+
+#: include/Components/BoldWidgetElementor.php:228 build/index.js:1
+#: src/components/ButtonBlock/index.js:83
+msgid "Color"
+msgstr "Color"
+
+#: include/BoldPaymentGatewayWoo.php:30
+msgid "Paga en línea con Bold "
+msgstr "Paga en línea con Bold "
+
+#: templates/bold-basic-checkout.php:14
+msgid "Te llevaremos a la pasarela de pagos Bold para completar tu pago de forma fácil y segura"
+msgstr "Te llevaremos a la pasarela de pagos Bold para completar tu pago de forma fácil y segura"
+
+#: include/Components/BoldWidgetElementor.php:152 build/index.js:1
+#: src/components/ButtonBlock/index.js:44
+msgid "Configuración del botón"
+msgstr "Configuración del botón"
+
+#: include/Components/BoldWidgetElementor.php:191 build/index.js:1
+#: src/components/ButtonBlock/index.js:66
+msgid "Descripción de la venta"
+msgstr "Descripción de la venta"
+
+#: include/Components/BoldWidgetElementor.php:175 build/index.js:1
+#: src/components/ButtonBlock/index.js:55
+msgid "Divisa"
+msgstr "Divisa"
+
+#: include/Components/BoldButtonBlock.php:39
+#: include/Components/BoldButtonBlock.php:44
+#: include/Components/BoldWidgetElementor.php:193
+#: include/Components/BoldWidgetElementor.php:208 build/index.js:1
+#: src/components/ButtonBlock/index.js:69
+#: src/components/ButtonBlock/index.js:78
+msgid "Opcional"
+msgstr "Opcional"
+
+#: include/Components/BoldWidgetElementor.php:202 build/index.js:1
+#: src/components/ButtonBlock/index.js:75
+msgid "URL a la que redirigir al cliente tras finalizar una transacción"
+msgstr "URL a la que redirigir al cliente tras finalizar una transacción"
+
+#: include/Components/BoldButtonBlock.php:34
+#: include/Components/BoldWidgetElementor.php:182 build/index.js:1
+#: src/components/ButtonBlock/index.js:63
+msgid "Si el monto es cero, se cobrará en COP"
+msgstr "Si el monto es cero, se cobrará en COP"
+
+#: include/Components/BoldButtonBlock.php:28
+#: include/Components/BoldWidgetElementor.php:166 build/index.js:1
+#: src/components/ButtonBlock/index.js:50
+msgid "Si quieres que tu cliente decida cuánto quiere pagar el monto deberá ser cero"
+msgstr "Si quieres que tu cliente decida cuánto quiere pagar el monto deberá ser cero"
+
+#: include/BoldPaymentGatewayWoo.php:21
+msgid "Paga en línea con Bold"
+msgstr "Paga en línea con Bold"
+
+#: templates/bold-basic-checkout.php:16
+msgid "Compra 100% protegida"
+msgstr "Compra 100% protegida"
+
+#: include/BoldPaymentGatewayWoo.php:738
+msgid "No se logró redireccionar a la pasarela de pagos de Bold"
+msgstr "No se logró redireccionar a la pasarela de pagos de Bold"
+
+#. Description of the plugin
+#: bold-co.php
+msgid "Recibe pagos en tu tienda de forma segura con los métodos de pago más usados y con la mejor experiencia para tus clientes."
+msgstr "Recibe pagos en tu tienda de forma segura con los métodos de pago más usados y con la mejor experiencia para tus clientes."
+
+#: bold-co.php:81
+msgid "Califica Bold pagos en linea en WordPress.org"
+msgstr "Califica Bold pagos en linea en WordPress.org"
+
+#: templates/bold-admin_panel.php:96
+msgid "Tarifas que se adaptan a cada tipo de negocio"
+msgstr "Tarifas que se adaptan a cada tipo de negocio"
+
+#: templates/bold-admin_panel.php:100
+msgid "Conoce nuestras tarifas para negocios que venden hasta $20 millones con Bold al mes."
+msgstr "Conoce nuestras tarifas para negocios que venden hasta $20 millones con Bold al mes."
+
+#: templates/bold-admin_panel.php:106
+msgid "Si tus ventas son mayores, te podemos ofrecer una tarifa especial."
+msgstr "Si tus ventas son mayores, te podemos ofrecer una tarifa especial."
+
+#: templates/bold-admin_panel.php:68
+msgid "Requisitos previos"
+msgstr "Requisitos previos"
+
+#: templates/bold-admin_panel.php:74
+msgid "Llaves de integración"
+msgstr "Llaves de integración"
+
+#: templates/bold-admin_panel.php:102
+msgid "Conocer más sobre tarifas"
+msgstr "Conocer más sobre tarifas"
+
+#: templates/bold-admin_panel.php:123
+msgid "aquí."
+msgstr "aquí."
+
+#: templates/bold-admin_panel.php:130
+msgid "Llaves de producción"
+msgstr "Llaves de producción"
+
+#: templates/bold-admin_panel.php:133
+msgid "Estas llaves sirven para identificar tu comercio dentro de Bold y garantizar la seguridad en las transacciones."
+msgstr "Estas llaves sirven para identificar tu comercio dentro de Bold y garantizar la seguridad en las transacciones."
+
+#: templates/bold-admin_panel.php:164
+msgid "Llaves de ambiente de pruebas"
+msgstr "Llaves de ambiente de pruebas"
+
+#: templates/bold-admin_panel.php:167
+msgid "Estas llaves sirven para testear la implementación del módulo de Bold en tu página web."
+msgstr "Estas llaves sirven para testear la implementación del módulo de Bold en tu página web."
+
+#: templates/bold-admin_panel.php:171
+msgid "Llave de identidad de prueba"
+msgstr "Llave de identidad de prueba"
+
+#: templates/bold-admin_panel.php:137
+msgid "Llave de identidad"
+msgstr "Llave de identidad"
+
+#: templates/bold-admin_panel.php:148
+msgid "Llave secreta"
+msgstr "Llave secreta"
+
+#: templates/bold-admin_panel.php:182
+msgid "Llave secreta de prueba"
+msgstr "Llave secreta de prueba"
+
+#: templates/bold-admin_panel.php:215
+msgid "Modo de producción"
+msgstr "Modo de producción"
+
+#: templates/bold-admin_panel.php:242 templates/bold-basic-checkout.php:15
+msgid "Modo de prueba"
+msgstr "Modo de prueba"
+
+#: templates/bold-admin_panel.php:244
+msgid "Usa este modo para que puedas integrar nuestras soluciones de pago sin tener que usar dinero real durante la fase de desarrollo."
+msgstr "Usa este modo para que puedas integrar nuestras soluciones de pago sin tener que usar dinero real durante la fase de desarrollo."
+
+#: templates/bold-admin_panel.php:222 templates/bold-admin_panel.php:248
+msgid "Inactivo"
+msgstr "Inactivo"
+
+#: templates/bold-admin_panel.php:222 templates/bold-admin_panel.php:248
+msgid "Activo"
+msgstr "Activo"
+
+#: templates/bold-admin_panel.php:258
+msgid "Datos de prueba"
+msgstr "Datos de prueba"
+
+#: templates/bold-admin_panel.php:267
+msgid "datos de prueba."
+msgstr "datos de prueba."
+
+#: templates/bold-admin_panel.php:434
+msgid "URL retorno por abandono"
+msgstr "URL retorno por abandono"
+
+#: templates/bold-admin_panel.php:450
+msgid "Guardar cambios"
+msgstr "Guardar cambios"
+
+#: templates/config-fields/payment-method-field.php:12
+msgid ""
+"Habilita el método de pago, haz clic en \"Guardar cambios\", y empieza a recibir\n"
+"        pagos con Bold."
+msgstr ""
+"Habilita el método de pago, haz clic en \"Guardar cambios\", y empieza a recibir\n"
+"        pagos con Bold."
+
+#. Plugin URI of the plugin
+#: bold-co.php
+msgid "https://developers.bold.co/pagos-en-linea/boton-de-pagos/plugins/wordpress"
+msgstr "https://developers.bold.co/pagos-en-linea/boton-de-pagos/plugins/wordpress"
+
+#. Author of the plugin
+#: bold-co.php include/BoldPaymentGatewayWoo.php:20
+msgid "Bold"
+msgstr "Bold"
+
+#. Author URI of the plugin
+#: bold-co.php
+msgid "http://www.bold.co/"
+msgstr "http://www.bold.co/"
+
+#: bold-co.php:65
+msgid "Ajustes"
+msgstr "Ajustes"
+
+#: bold-co.php:66
+msgid "Documentación"
+msgstr "Documentación"
+
+#: bold-co.php:67
+msgid "Soporte"
+msgstr "Soporte"
+
+#: include/BoldCommon.php:281
+msgid "Tus llaves de identidad y secreta son inválidas, revisa la información."
+msgstr "Tus llaves de identidad y secreta son inválidas, revisa la información."
+
+#: include/BoldMenuAdmin.php:79
+msgid "Actualizaste tus órdenes."
+msgstr "Actualizaste tus órdenes."
+
+#: include/BoldCronManager.php:28 include/BoldMenuAdmin.php:82
+msgid "No se pudieron actualizar tus órdenes, vuelve a intentarlo."
+msgstr "No se pudieron actualizar tus órdenes, vuelve a intentarlo."
+
+#: include/BoldMenuAdmin.php:89
+msgid "No se pudo actualizar la información, no paso la verificación de seguridad. Intente de nuevo."
+msgstr "No se pudo actualizar la información, no paso la verificación de seguridad. Intente de nuevo."
+
+#: include/BoldMenuAdmin.php:99
+msgid "No se pudo guardar la información, no paso la verificación de seguridad. Intente de nuevo."
+msgstr "No se pudo guardar la información, no paso la verificación de seguridad. Intente de nuevo."
+
+#: include/BoldMenuAdmin.php:112
+msgid "Guardaste tus configuraciones."
+msgstr "Guardaste tus configuraciones."
+
+#: include/BoldMenuAdmin.php:113
+msgid "Guardaste tus configuraciones, recuerda habilitar el método de pago."
+msgstr "Guardaste tus configuraciones, recuerda habilitar el método de pago."
+
+#: include/BoldPaymentGatewayWoo.php:22
+msgid "Integración de la pasarela de pagos Bold con WooCommerce."
+msgstr "Integración de la pasarela de pagos Bold con WooCommerce."
+
+#. translators: %1$s addon message if is sanbox
+#: include/BoldPaymentGatewayWoo.php:124
+msgid "Recuerda configurar tus llaves de integración en modo %1$s antes de habilitar el plugin."
+msgstr "Recuerda configurar tus llaves de integración en modo %1$s antes de habilitar el plugin."
+
+#. translators: %1$s currencies allowed for use payment method
+#: include/BoldPaymentGatewayWoo.php:135
+msgid "Recuerda que en Bold por el momento solo aceptamos %1$s"
+msgstr "Recuerda que en Bold por el momento solo aceptamos %1$s"
+
+#. translators: %1$s prefix message if is sanbox
+#: include/BoldPaymentGatewayWoo.php:275
+msgid "%1$s En este momento no puedes pagar con Bold. Si quieres usar este método de pago, por favor comunícate con el comercio."
+msgstr "%1$s En este momento no puedes pagar con Bold. Si quieres usar este método de pago, por favor comunícate con el comercio."
+
+#. translators: %1$s payment status reported from Bold
+#: include/BoldPaymentGatewayWoo.php:328
+msgid "La transacción en Bold se encuentra en estado: %1$s"
+msgstr "La transacción en Bold se encuentra en estado: %1$s"
+
+#. translators: %1$s payment method reported from Bold
+#: include/BoldPaymentGatewayWoo.php:343
+msgid "El pago se realizó a través de %1$s"
+msgstr "El pago se realizó a través de %1$s"
+
+#. translators: %1$s number of order. %2$s status of transaction.
+#: include/BoldPaymentGatewayWoo.php:353
+msgid "El numero de transacción en Bold para esta orden  %1$s es: %2$s"
+msgstr "El numero de transacción en Bold para esta orden  %1$s es: %2$s"
+
+#: include/BoldPaymentGatewayWoo.php:370
+msgid "Se realizó anulación de la transacción"
+msgstr "Se realizó anulación de la transacción"
+
+#: include/BoldPaymentGatewayWoo.php:451
+msgid "Esta orden es de prueba. "
+msgstr "Esta orden es de prueba. "
+
+#: include/BoldPaymentGatewayWoo.php:454
+msgid "La orden no fue recibida. Por favor, póngase en contacto con el administrador para validar el pago."
+msgstr "La orden no fue recibida. Por favor, póngase en contacto con el administrador para validar el pago."
+
+#. translators: %1$s type of transaction test/prod. %2$s custom message to note
+#. in order.
+#: include/BoldPaymentGatewayWoo.php:460
+msgid "%1$s Tu orden tiene el estado \"%2$s\""
+msgstr "%1$s Tu orden tiene el estado \"%2$s\""
+
+#. translators: %s the custom short description for payments in checkout
+#. processed with Bold
+#: include/BoldPaymentGatewayWoo.php:655
+msgid "Pago de mi pedido #%s"
+msgstr "Pago de mi pedido #%s"
+
+#: include/BoldPaymentGatewayWoo.php:716
+msgid "Esta orden es de prueba"
+msgstr "Esta orden es de prueba"
+
+#: include/BoldSettingModel.php:30
+msgid "Tienes órdenes pendientes de pago o en estado fallido en este momento, no se puede editar el prefijo hasta que se actualicen."
+msgstr "Tienes órdenes pendientes de pago o en estado fallido en este momento, no se puede editar el prefijo hasta que se actualicen."
+
+#: include/BoldSettingModel.php:36
+msgid "Debes agregar un prefijo. Por defecto tomara un identificador."
+msgstr "Debes agregar un prefijo. Por defecto tomara un identificador."
+
+#: include/BoldSettingModel.php:43
+msgid "Solo se aceptan valores alfanuméricos, \"_\" y \"-\""
+msgstr "Solo se aceptan valores alfanuméricos, \"_\" y \"-\""
+
+#. translators: %1$s the custom prefix set by the admin for their orders
+#. processed with Bold
+#: include/BoldSettingModel.php:50
+msgid "El prefijo no puede iniciar con la palabra \"%1$s\""
+msgstr "El prefijo no puede iniciar con la palabra \"%1$s\""
+
+#: include/BoldSettingModel.php:90
+msgid "La URL de retorno por abandono es inválida, debe iniciar con el protocolo https:// y a ser posible del dominio de tu negocio online."
+msgstr "La URL de retorno por abandono es inválida, debe iniciar con el protocolo https:// y a ser posible del dominio de tu negocio online."
+
+#. translators: %1$s the webhook API url that automatically updates orders
+#. processed with Bold
+#: include/BoldSettingModel.php:263
+msgid "Tu webhook aun no esta configurado, inicia sesión en Bold y configura el webhook %1$s"
+msgstr "Tu webhook aun no esta configurado, inicia sesión en Bold y configura el webhook %1$s"
+
+#: include/Components/BoldShortcode.php:38
+#: include/Components/BoldWidgetElementor.php:286
+msgid "Por favor verifica la configuración."
+msgstr "Por favor verifica la configuración."
+
+#: templates/bold-admin_panel.php:28
+msgid "Ir a deshabilitar el método de pago"
+msgstr "Ir a deshabilitar el método de pago"
+
+#: templates/bold-admin_panel.php:28
+msgid "Ir a habilitar el método de pago"
+msgstr "Ir a habilitar el método de pago"
+
+#: templates/bold-admin_panel.php:45
+#: templates/config-fields/payment-method-field.php:10
+msgid "Método de pago"
+msgstr "Método de pago"
+
+#: templates/bold-admin_panel.php:46
+msgid "Para habilitar el método de pago y empezar a recibir pagos con Bold, debes completar las configuraciones y hacer clic en \"Guardar cambios\"."
+msgstr "Para habilitar el método de pago y empezar a recibir pagos con Bold, debes completar las configuraciones y hacer clic en \"Guardar cambios\"."
+
+#: templates/bold-admin_panel.php:72 templates/bold-admin_panel.php:73
+msgid "Version mínima recomendada de"
+msgstr "Version mínima recomendada de"
+
+#: templates/bold-admin_panel.php:77
+msgid "Para conocer más detalles acerca de la configuración e integración del plugin del Botón de pagos Bold, puedes ver la"
+msgstr "Para conocer más detalles acerca de la configuración e integración del plugin del Botón de pagos Bold, puedes ver la"
+
+#: templates/bold-admin_panel.php:83
+msgid "documentación oficial"
+msgstr "documentación oficial"
+
+#: templates/bold-admin_panel.php:113
+msgid "Ingresa tus llaves de integración"
+msgstr "Ingresa tus llaves de integración"
+
+#: templates/bold-admin_panel.php:116
+msgid "Conoce más sobre las llaves de integración y cómo puedes acceder a ellas"
+msgstr "Conoce más sobre las llaves de integración y cómo puedes acceder a ellas"
+
+#: templates/bold-admin_panel.php:197
+msgid "Escoge qué modo quieres usar"
+msgstr "Escoge qué modo quieres usar"
+
+#: templates/bold-admin_panel.php:217
+msgid ""
+"Usa este modo luego de haber completado toda la integración, para que tus clientes puedan hacer\n"
+"                    pagos reales en tu página web."
+msgstr ""
+"Usa este modo luego de haber completado toda la integración, para que tus clientes puedan hacer\n"
+"                    pagos reales en tu página web."
+
+#: templates/bold-admin_panel.php:260
+msgid "Haz una compra simulada y testea tu integración, activando el modo de prueba. Usa los"
+msgstr "Haz una compra simulada y testea tu integración, activando el modo de prueba. Usa los"
+
+#: templates/bold-admin_panel.php:274
+msgid "Notificaciones de venta"
+msgstr "Notificaciones de venta"
+
+#: templates/bold-admin_panel.php:277
+msgid "Webhook (Obligatorio)"
+msgstr "Webhook (Obligatorio)"
+
+#: templates/bold-admin_panel.php:280
+msgid ""
+"Configura esta opción para recibir notificaciones automatizadas de los estados de las transacciones\n"
+"                    hechas con nuestros métodos de pago, o si estás presentando inconvenientes con la actualización del\n"
+"                    estado de las órdenes."
+msgstr ""
+"Configura esta opción para recibir notificaciones automatizadas de los estados de las transacciones\n"
+"                    hechas con nuestros métodos de pago, o si estás presentando inconvenientes con la actualización del\n"
+"                    estado de las órdenes."
+
+#: templates/bold-admin_panel.php:282 templates/bold-admin_panel.php:378
+#: templates/bold-admin_panel.php:395 templates/bold-admin_panel.php:444
+msgid "Conoce más"
+msgstr "Conoce más"
+
+#: templates/bold-admin_panel.php:286 templates/bold-admin_panel.php:380
+#: templates/bold-admin_panel.php:397 templates/bold-admin_panel.php:446
+msgid "aquí"
+msgstr "aquí"
+
+#: templates/bold-admin_panel.php:290
+msgid "Inicia sesión en"
+msgstr "Inicia sesión en"
+
+#: templates/bold-admin_panel.php:297
+msgid "y en la sección Integraciones configura el webhook ingresando la siguiente URL:"
+msgstr "y en la sección Integraciones configura el webhook ingresando la siguiente URL:"
+
+#: templates/bold-admin_panel.php:309
+msgid "Copiar URL"
+msgstr "Copiar URL"
+
+#: templates/bold-admin_panel.php:315
+msgid "Actualización manual"
+msgstr "Actualización manual"
+
+#: templates/bold-admin_panel.php:319
+msgid "Actualiza de forma manual los estados de las transacciones hechas con nuestros métodos de pago."
+msgstr "Actualiza de forma manual los estados de las transacciones hechas con nuestros métodos de pago."
+
+#: templates/bold-admin_panel.php:322
+msgid "Actualizar las órdenes de"
+msgstr "Actualizar las órdenes de"
+
+#: templates/bold-admin_panel.php:331
+msgid "Configuraciones adicionales"
+msgstr "Configuraciones adicionales"
+
+#: templates/bold-admin_panel.php:336
+msgid "Color del logo"
+msgstr "Color del logo"
+
+#: templates/bold-admin_panel.php:337
+msgid ""
+"Selecciona el color del logo Bold que mejor se\n"
+"                            ajuste al diseño de tu página web."
+msgstr ""
+"Selecciona el color del logo Bold que mejor se\n"
+"                        ajuste al diseño de tu página web."
+
+#: templates/bold-admin_panel.php:356
+msgid "Logo de color para fondos claros"
+msgstr "Logo de color para fondos claros"
+
+#: templates/bold-admin_panel.php:373
+msgid "Logo de color para fondos oscuros"
+msgstr "Logo de color para fondos oscuros"
+
+#: templates/bold-admin_panel.php:385
+msgid "Prefijo"
+msgstr "Prefijo"
+
+#: templates/bold-admin_panel.php:394
+msgid ""
+"Puedes agregar un prefijo al número de las órdenes. Sólo se aceptan valores alfanuméricos, guiones\n"
+"                    bajos \"_\" y medios \"-\"."
+msgstr ""
+"Puedes agregar un prefijo al número de las órdenes. Sólo se aceptan valores alfanuméricos, guiones\n"
+"                    bajos \"_\" y medios \"-\"."
+
+#: templates/bold-admin_panel.php:443
+msgid "Configura una URL de retorno para redirigir al usuario si abandona o cancela. Si no lo haces, usaremos la URL del checkout predeterminada."
+msgstr "Configura una URL de retorno para redirigir al usuario si abandona o cancela. Si no lo haces, usaremos la URL del checkout predeterminada."
+
+#. translators: %s is the remote version of the plugin that is available
+#: templates/bold-version-notice.php:22
+msgid "La nueva versión del Plugin Bold %s ya está disponible para ti"
+msgstr "La nueva versión del Plugin Bold %s ya está disponible para ti"
+
+#. translators: %s is the local version of the plugin that the user has
+#. installed
+#: templates/bold-version-notice.php:28
+msgid "Tu versión actual es la %s, actualízala ahora para tener una mejor experiencia y evitar posibles errores."
+msgstr "Tu versión actual es la %s, actualízala ahora para tener una mejor experiencia y evitar posibles errores."
+
+#: templates/config-fields/config-field.php:10
+msgid "Configuraciones del plugin"
+msgstr "Configuraciones del plugin"
+
+#: templates/config-fields/config-field.php:12
+msgid "Configura las opciones a tu gusto para tener una mejor experiencia."
+msgstr "Configura las opciones a tu gusto para tener una mejor experiencia."
+
+#: templates/config-fields/config-field.php:14
+msgid "Ir a configuraciones"
+msgstr "Ir a configuraciones"

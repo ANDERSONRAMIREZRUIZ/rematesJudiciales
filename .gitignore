@@ -1,0 +1,21 @@
+﻿# WordPress config (contains secrets)
+/wp-config.php
+
+# Backups & migrations (very large)
+/wp-content/ai1wm-backups/
+/wp-content/wpvividbackups/
+/wp-content/wpvivid_staging/
+/wp-content/wpvivid_uploads/
+
+# Caches / temp
+/wp-content/cache/
+/wp-content/litespeed/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/jetpack-waf/
+/wp-content/.litespeed_conf.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log

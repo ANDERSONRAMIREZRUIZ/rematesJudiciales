@@ -1,0 +1,34 @@
+<wpml-config>
+  <custom-fields>
+    <custom-field action="copy-once">neve_meta_content_width</custom-field>
+    <custom-field action="copy-once">neve_meta_disable_title</custom-field>
+    <custom-field action="copy-once">neve_meta_sidebar</custom-field>
+    <custom-field action="copy-once">neve_meta_enable_content_width</custom-field>
+    <custom-field action="copy-once">neve_meta_disable_header</custom-field>
+    <custom-field action="copy-once">neve_meta_disable_footer</custom-field>
+  </custom-fields>
+  <admin-texts>
+    <key name="theme_mods_neve">
+      <key name="neve_exclusive_products_title"/>
+      <key name="neve_sale_tag_text"/>
+      <key name="neve_metadata_separator"/>
+
+      <key name="neve_post_comment_section_title"/>
+      <key name="neve_post_comment_form_title"/>
+      <key name="neve_post_comment_form_button_text"/>
+      <key name="nav-icon_menu_label"/>
+      <key name="header_search_button_text"/>
+      <key name="header_palette_switch_placeholder"/>
+
+      <key name="custom_html_content"/>
+      <key name="neve_top_bar_content"/>
+      <key name="footer_copyright_content"/>
+      <key name="button_base_text_setting"/>
+      <key name="button_base_link_setting"/>
+      <key name="header_search_placeholder"/>
+      <key name="header_search_responsive_placeholder"/>
+      <key name="neve_single_post_metadata_separator"/>
+      <key name="neve_scroll_to_top_label"/>
+    </key>
+  </admin-texts>
+</wpml-config>

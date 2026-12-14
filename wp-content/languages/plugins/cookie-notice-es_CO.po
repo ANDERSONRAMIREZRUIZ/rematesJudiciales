@@ -1,0 +1,792 @@
+# Translation of Plugins - Cookie Notice &amp; Compliance for GDPR / CCPA - Stable (latest release) in Spanish (Colombia)
+# This file is distributed under the same license as the Plugins - Cookie Notice &amp; Compliance for GDPR / CCPA - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-10-07 04:47:55+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.0-alpha.9\n"
+"Language: es_CO\n"
+"Project-Id-Version: Plugins - Cookie Notice &amp; Compliance for GDPR / CCPA - Stable (latest release)\n"
+
+#: includes/settings.php:460 includes/welcome.php:310 includes/welcome.php:590
+#: includes/welcome.php:688
+msgid "Basic"
+msgstr "Básico"
+
+#: includes/welcome.php:311
+msgid "Free"
+msgstr "Gratis"
+
+#: includes/settings.php:464 includes/welcome.php:315 includes/welcome.php:346
+msgid "Consent Analytics Dashboard"
+msgstr "Escritorio de analítica de consentimientos"
+
+#: includes/welcome.php:584 includes/welcome.php:682
+msgid "Select Plan"
+msgstr "Elige un plan"
+
+#: includes/settings.php:178
+msgid "month"
+msgstr "mes"
+
+#: includes/welcome.php:361
+msgid "I don’t want to create an account now"
+msgstr "No quiero crear una cuenta ahora"
+
+#: includes/welcome.php:379
+msgid "Congratulations"
+msgstr "Enhorabuena"
+
+#: includes/welcome.php:410
+msgid "Compliance check"
+msgstr "Comprobación de cumplimiento"
+
+#: includes/welcome.php:411
+msgid "This is a Compliance Check to determine your site’s compliance with updated data processing and consent rules under GDPR, CCPA and other international data privacy laws."
+msgstr "Esta es una comprobación de cumplimiento para determinar el cumplimiento de tu sitio con el procesamiento de datos actualizados y las reglas de consentimiento de RGPD, CCPA y otras leyes internacionales de privacidad de datos."
+
+#: includes/welcome.php:417
+msgid "Checking..."
+msgstr "Comprobando..."
+
+#: includes/welcome.php:420
+msgid "Notifies visitors that site uses cookies."
+msgstr "Avisa a los visitantes que el sitio usa cookies."
+
+#: includes/welcome.php:421
+msgid "Non-essential cookies blocked until consent is registered."
+msgstr "Las cookies no esenciales se bloquean hasta que se registre el consentimiento."
+
+#: includes/welcome.php:422
+msgid "Separate consent requested per purpose of use."
+msgstr "Se solicita el consentimiento por separado para cada propósito de uso."
+
+#: includes/welcome.php:423
+msgid "Proof-of-consent stored in secure audit format."
+msgstr "Prueba de consentimiento almacenada en un formato de auditoría seguro."
+
+#: includes/welcome.php:439
+msgid "Live Setup"
+msgstr "Configuración en directo"
+
+#: includes/welcome.php:440
+msgid "Configure your Cookie Notice & Compliance design and compliance features through the options below. Click Apply Setup to save the configuration and go to selecting your preferred cookie solution."
+msgstr "Configura tu diseño y características de cumplimiento de Cookie Notice & Compliance desde las siguientes opciones. Haz clic en «Aplicar configuración» para guardar la configuración y ve a seleccionar tu solución de cookies favorita."
+
+#: includes/welcome.php:519
+msgid "Apply Setup"
+msgstr "Aplicar configuración"
+
+#: includes/welcome.php:539
+msgid "Create a Cookie Compliance&trade; account and select your preferred plan."
+msgstr "Crea una cuenta en Cookie Compliance&trade; y selecciona tu plan favorito."
+
+#: includes/welcome.php:595 includes/welcome.php:696 includes/welcome.php:735
+msgid "Confirm"
+msgstr "Confirmar"
+
+#: includes/welcome.php:621 includes/welcome.php:722
+msgid "Submit"
+msgstr "Enviar"
+
+#: includes/welcome.php:648
+msgid "Sign in to your existing Cookie Compliance&trade; account and select your preferred plan."
+msgstr "Accede a tu cuenta existente de Cookie Compliance&trade; y selecciona tu plan favorito."
+
+#: includes/welcome.php:292
+msgid "Take a proactive approach to data protection and consent laws by signing up for Cookie Compliance account. Then select a limited Basic Plan for free or get one of the Professional Plans for unlimited visits, consent storage, languages and customizations."
+msgstr "Adopta un enfoque proactivo respecto a la protección de datos y las leyes de consentimiento registrando una cuenta Cookie Compliance. A continuación, selecciona un plan básico limitado de forma gratuita u obtén uno de los planes profesionales para obtener visitas ilimitadas, almacenamiento de consentimientos, idiomas y personalizaciones."
+
+#: includes/settings.php:168
+msgid "Do Not Sell"
+msgstr "Do Not Sell"
+
+#: includes/settings.php:169
+msgid "Preferences"
+msgstr "Preferencias"
+
+#: cookie-notice.php:1139
+msgid "Free Upgrade"
+msgstr "Actualización gratuita"
+
+#: includes/settings.php:722
+msgid "Log in & configure"
+msgstr "Accede y configura"
+
+#: includes/settings.php:741
+msgid "Add Compliance features"
+msgstr "Añadir características de cumplimiento"
+
+#: includes/welcome.php:129
+msgid "Passed"
+msgstr "Correcto"
+
+#: includes/welcome.php:130
+msgid "Failed"
+msgstr "Falló"
+
+#: includes/welcome.php:255
+msgid "Cookie Compliance is a free web application that enables websites to take a proactive approach to data protection and consent laws."
+msgstr "Cookie Compliance es una aplicación web gratuita que permite a las webs adoptar un enfoque proactivo respecto a las leyes de protección de datos y consentimiento."
+
+#: includes/welcome.php:266
+msgid "Sign up to Cookie Compliance"
+msgstr "Registrate en Cookie Compliance"
+
+#: includes/welcome.php:652
+msgid "Account Login"
+msgstr "Acceso a la cuenta"
+
+#: includes/welcome.php:677
+msgid "Don't have an account yet?"
+msgstr "¿Aún no tienes una cuenta?"
+
+#: includes/welcome.php:677
+msgid "Sign up"
+msgstr "Registro"
+
+#: includes/settings.php:234
+msgid "Cookies"
+msgstr "Cookies"
+
+#: includes/settings.php:591 includes/settings.php:608
+msgid "Compliance Settings"
+msgstr "Ajustes de Compliance"
+
+#: includes/settings.php:598 includes/settings.php:703
+#: includes/settings.php:717 includes/settings.php:736 includes/welcome.php:421
+msgid "Autoblocking"
+msgstr "Bloqueo automático"
+
+#: includes/settings.php:614
+msgid "Notice Settings"
+msgstr "Ajustes del aviso"
+
+#: includes/settings.php:631
+msgid "Notice Design"
+msgstr "Diseño del aviso"
+
+#: includes/settings.php:702 includes/settings.php:716
+#: includes/settings.php:735
+msgid "Notice"
+msgstr "Aviso"
+
+#: includes/settings.php:704 includes/settings.php:718
+#: includes/settings.php:737 includes/welcome.php:422
+msgid "Cookie Categories"
+msgstr "Categorías de cookies"
+
+#: includes/settings.php:705 includes/settings.php:719
+#: includes/settings.php:738 includes/welcome.php:423
+msgid "Proof-of-Consent"
+msgstr "Prueba de consentimiento"
+
+#: includes/settings.php:1685
+msgid "Settings saved."
+msgstr "Ajustes guardados."
+
+#: includes/welcome.php:543
+msgid "Create Account"
+msgstr "Crear una cuenta"
+
+#: includes/welcome.php:577
+msgid "Already have an account?"
+msgstr "¿Ya tienes una cuenta?"
+
+#: includes/settings.php:274
+msgid "Cookie Notice & Compliance for GDPR/CCPA"
+msgstr "Cookie Notice & Compliance for GDPR/CCPA"
+
+#: includes/settings.php:592 includes/settings.php:609
+msgid "Compliance status"
+msgstr "Estado de cumplimiento"
+
+#: includes/settings.php:593 includes/settings.php:610
+msgid "App ID"
+msgstr "ID de la aplicación"
+
+#: includes/settings.php:594 includes/settings.php:611
+msgid "App Key"
+msgstr "Clave de la aplicación"
+
+#: includes/settings.php:597
+msgid "Miscellaneous Settings"
+msgstr "Ajustes varios"
+
+#: includes/settings.php:601
+msgid "Cache"
+msgstr "Caché"
+
+#: includes/settings.php:702 includes/settings.php:703
+#: includes/settings.php:704 includes/settings.php:705
+#: includes/settings.php:716 includes/settings.php:735
+msgid "Active"
+msgstr "Activa"
+
+#: includes/settings.php:708
+msgid "Log in & Configure"
+msgstr "Accede y configura"
+
+#: includes/settings.php:717 includes/settings.php:718
+#: includes/settings.php:719
+msgid "Pending"
+msgstr "Pendiente"
+
+#: includes/settings.php:723
+msgid "Log into the Cookie Compliance&trade; web application and complete the setup process."
+msgstr "Accede en la aplicación de Cookie Compliance&trade; y completa el proceso de configuración."
+
+#: includes/settings.php:736 includes/settings.php:737
+#: includes/settings.php:738
+msgid "Inactive"
+msgstr "Inactiva"
+
+#: includes/settings.php:757
+msgid "Enter your Cookie Compliance&trade; application ID."
+msgstr "Introduce tu ID de aplicación de Cookie Compliance&trade;."
+
+#: includes/settings.php:770
+msgid "Enter your Cookie Compliance&trade; application secret key."
+msgstr "Introduce tu clave secreta de aplicación de Cookie Compliance&trade;."
+
+#: includes/settings.php:801
+msgid "Purge Cache"
+msgstr "Purgar la caché"
+
+#: includes/settings.php:803
+msgid "Click the Purge Cache button to refresh the app configuration."
+msgstr "Haz clic en el botón de vaciar caché para recargar la configuración de la aplicación."
+
+#: includes/welcome.php:490
+msgid "Banner Design"
+msgstr "Diseño del banner"
+
+#: includes/welcome.php:494
+msgid "Select your preferred display position"
+msgstr "Selecciona tu posición de visualización preferida"
+
+#: includes/welcome.php:498
+msgid "Left"
+msgstr "Izquierda"
+
+#: includes/welcome.php:499
+msgid "Right"
+msgstr "Derecha"
+
+#: includes/welcome.php:500
+msgid "Center"
+msgstr "Centro"
+
+#: includes/welcome.php:504
+msgid "Adjust the banner color scheme"
+msgstr "Ajustar el esquema de colores del banner"
+
+#: includes/welcome.php:506
+msgid "Color of the buttons and interactive elements."
+msgstr "Color de los botones y de los elementos interactivos."
+
+#: includes/welcome.php:507
+msgid "Color of the banner background."
+msgstr "Color del fondo del banner."
+
+#: includes/welcome.php:509
+msgid "Color of the borders and inactive elements."
+msgstr "Color de los bordes y los elementos inactivos."
+
+#: includes/welcome.php:508
+msgid "Color of the body text."
+msgstr "Color del texto del cuerpo."
+
+#: includes/welcome.php:510
+msgid "Color of the heading text."
+msgstr "Color del texto del encabezado."
+
+#: includes/welcome.php:511
+msgid "Color of the button text."
+msgstr "Color del texto del botón."
+
+#: includes/welcome.php:537
+msgid "Compliance account"
+msgstr "Cuenta en Compliance"
+
+#: includes/welcome.php:548 includes/welcome.php:657
+msgid "Email address"
+msgstr "Dirección de correo electrónico"
+
+#: includes/welcome.php:551 includes/welcome.php:660
+msgid "Password"
+msgstr "Contraseña"
+
+#: includes/welcome.php:555
+msgid "Confirm Password"
+msgstr "Confirmar contraseña"
+
+#: includes/welcome.php:563
+msgid "Sign Up"
+msgstr "Registro"
+
+#: includes/welcome.php:296
+msgid "Compliance Plans"
+msgstr "Planes de Compliance"
+
+#: includes/welcome.php:600 includes/welcome.php:701
+msgid "Payment Method"
+msgstr "Método de pago"
+
+#: includes/welcome.php:602 includes/welcome.php:703
+msgid "Credit Card"
+msgstr "Tarjeta de crédito"
+
+#: includes/welcome.php:603 includes/welcome.php:704
+msgid "PayPal"
+msgstr "PayPal"
+
+#: includes/welcome.php:609 includes/welcome.php:710
+msgid "Card Number"
+msgstr "Número de la tarjeta"
+
+#: includes/welcome.php:613 includes/welcome.php:714
+msgid "Expiration Date"
+msgstr "Fecha de caducidad"
+
+#: includes/welcome.php:617 includes/welcome.php:718
+msgid "CVC/CVV"
+msgstr "CVC/CVV"
+
+#: includes/welcome.php:646
+msgid "Compliance Sign in"
+msgstr "Accede a Compliance"
+
+#: includes/welcome.php:577 includes/welcome.php:663
+msgid "Sign in"
+msgstr "Iniciar sesión"
+
+#: includes/welcome.php:755
+msgid "Success!"
+msgstr "¡Conseguido!"
+
+#: includes/welcome.php:267
+msgid "Skip for now"
+msgstr "Omitir por ahora"
+
+#. Plugin Name of the plugin
+msgid "Cookie Notice & Compliance for GDPR / CCPA"
+msgstr "Cookie Notice & Compliance for GDPR / CCPA"
+
+#. Author URI of the plugin
+msgid "https://hu-manity.co/"
+msgstr "https://hu-manity.co/"
+
+#. Description of the plugin
+msgid "Cookie Notice allows you to you elegantly inform users that your site uses cookies and helps you comply with GDPR, CCPA and other data privacy laws."
+msgstr "Cookie Notice te permite informar elegantemente a los usuarios de que tu sitio usa cookies y te ayuda a cumplir con el RGPD, la CCPA y otras leyes de privacidad de datos."
+
+#. Author of the plugin
+msgid "Hu-manity.co"
+msgstr "Hu-manity.co"
+
+#: includes/welcome-api.php:35 includes/welcome-api.php:39
+#: includes/welcome-api.php:46 includes/welcome-api.php:59
+#: includes/welcome.php:207 includes/welcome.php:235 includes/welcome.php:238
+msgid "You do not have permission to access this page."
+msgstr "No tienes permiso para acceder a esta página."
+
+#: includes/welcome-api.php:115 includes/welcome-api.php:349
+#: includes/welcome-api.php:391 includes/welcome-api.php:550
+#: includes/welcome-api.php:624 includes/welcome-api.php:1168
+#: includes/welcome.php:128
+msgid "Unexpected error occurred. Please try again later."
+msgstr "Ha ocurrido un error inesperado. Por favor, inténtalo de nuevo más tarde."
+
+#: includes/welcome-api.php:152
+msgid "Empty plan or payment method data."
+msgstr "Datos del plan o del método de pago vacíos."
+
+#: includes/welcome-api.php:187
+msgid "Unable to create customer data."
+msgstr "No ha sido posible crear los datos de cliente."
+
+#: includes/welcome-api.php:276
+msgid "Please accept the Terms of Service to proceed."
+msgstr "Por favor, acepta los términos de servicio para continuar."
+
+#: includes/welcome-api.php:285 includes/welcome-api.php:518
+msgid "Email is not allowed to be empty."
+msgstr "El campo del correo electrónico no puede estar vacío."
+
+#: includes/welcome-api.php:295 includes/welcome-api.php:527
+msgid "Password is not allowed to be empty."
+msgstr "El campo de la contraseña no puede estar vacío."
+
+#: includes/welcome-api.php:307
+msgid "Passwords do not match."
+msgstr "Las contraseñas no coinciden."
+
+#: includes/welcome.php:139
+msgid "Please fill all the required fields."
+msgstr "Por favor, rellena todos los campos obligatorios."
+
+#: includes/welcome.php:253 includes/welcome.php:290
+msgid "The next generation of Cookie Notice"
+msgstr "La siguiente generación de Cookie Notice"
+
+#: includes/welcome.php:385
+msgid "Go to Application"
+msgstr "Ir a la aplicación"
+
+#: includes/welcome.php:413
+msgid "Site URL"
+msgstr "URL del sitio"
+
+#: includes/welcome.php:414
+msgid "Site Name"
+msgstr "Nombre del sitio"
+
+#: includes/welcome.php:444
+msgid "Banner Compliance"
+msgstr "Banner de Compliance"
+
+#: includes/welcome.php:465
+msgid "Select the laws that apply to your business"
+msgstr "Selecciona las leyes que aplican a tu negocio"
+
+#: includes/welcome.php:467
+msgid "GDPR"
+msgstr "RGPD"
+
+#: includes/welcome.php:468
+msgid "CCPA"
+msgstr "CCPA"
+
+#: includes/settings.php:1305
+msgid "Bar opacity"
+msgstr "Opacidad de la barra"
+
+#: includes/settings.php:624
+msgid "Accepted expiry"
+msgstr "Caducidad de la aceptación"
+
+#: includes/settings.php:625
+msgid "Rejected expiry"
+msgstr "Caducidad del rechazo"
+
+#: includes/settings.php:1146
+msgid "The amount of time that the cookie should be stored for when user accepts the notice."
+msgstr "La cantidad de tiempo durante el que la cookie debe ser almacenada cuando el usuario acepta el aviso."
+
+#: includes/settings.php:1167
+msgid "The amount of time that the cookie should be stored for when the user doesn't accept the notice."
+msgstr "La cantidad de tiempo durante el que la cookie debe ser almacenada cuando el usuario no acepta el aviso."
+
+#: includes/settings.php:95
+msgid "Light"
+msgstr "Claro"
+
+#: includes/settings.php:96
+msgid "Dark"
+msgstr "Oscuro"
+
+#: includes/settings.php:189
+msgid "You can revoke your consent any time using the Revoke consent button."
+msgstr "Puedes revocar tu consentimiento en cualquier momento usando el botón de revocación del consentimiento."
+
+#: includes/settings.php:190 includes/settings.php:619
+msgid "Revoke consent"
+msgstr "Revocar el consentimiento"
+
+#: includes/settings.php:618
+msgid "Refuse consent"
+msgstr "Rechazar el consentimiento"
+
+#: includes/settings.php:623
+msgid "On click"
+msgstr "Al hacer clic"
+
+#: includes/settings.php:938
+msgid "The text of the option to accept the notice and make it disappear."
+msgstr "El texto de la opción para aceptar el aviso y hacerlo desaparecer."
+
+#: includes/settings.php:957
+msgid "The text of the button to refuse the consent."
+msgstr "El texto del botón para rechazar el consentimiento."
+
+#: includes/settings.php:1009
+msgid "Enter the revoke message."
+msgstr "Introduce el mensaje de revocación."
+
+#: includes/settings.php:1076
+msgid "Select where to redirect user for more information."
+msgstr "Selecciona a dónde redirigir al usuario para más información."
+
+#: includes/settings.php:1205
+msgid "Select location for the notice."
+msgstr "Selecciona la ubicación del aviso."
+
+#: includes/settings.php:1224
+msgid "Select the animation style."
+msgstr "Selecciona el estilo de la animación."
+
+#: includes/settings.php:1239
+msgid "Enable to accept the notice when user scrolls."
+msgstr "Actívalo para aceptar el aviso cuando el usuario hace scroll."
+
+#: includes/settings.php:1242
+msgid "Number of pixels user has to scroll to accept the notice and make it disappear."
+msgstr "Número de píxeles que el usuario tiene que hacer scroll para aceptar el aviso y hacerlo desaparecer."
+
+#: includes/settings.php:1255
+msgid "Enable to accept the notice on any click on the page."
+msgstr "Actívalo para aceptar el aviso con cualquier clic en la página."
+
+#: includes/settings.php:112
+msgid "Banner"
+msgstr "Banner"
+
+#: includes/settings.php:1123
+msgid "Select the privacy policy link position."
+msgstr "Selecciona la posición del enlace de la política de privacidad."
+
+#: includes/settings.php:1066
+msgid "The text of the privacy policy button."
+msgstr "El texto de botón de política de privacidad."
+
+#: includes/settings.php:100
+msgid "Automatic"
+msgstr "Automático"
+
+#: includes/settings.php:101
+msgid "Manual"
+msgstr "Manual"
+
+#: includes/settings.php:125
+msgid "An hour"
+msgstr "Una hora"
+
+#: includes/settings.php:167 includes/settings.php:191
+#: includes/settings.php:617
+msgid "Privacy policy"
+msgstr "Política de privacidad"
+
+#: includes/settings.php:635
+msgid "Button class"
+msgstr "Clase del botón"
+
+#: includes/settings.php:979
+msgid "Head"
+msgstr "Cabecera"
+
+#: includes/settings.php:980
+msgid "Body"
+msgstr "Cuerpo"
+
+#: includes/settings.php:983
+msgid "The code to be used in your site header, before the closing head tag."
+msgstr "El código a usar en la cabecera de tu sitio, antes de la etiqueta de cierre de «head»."
+
+#: includes/settings.php:987
+msgid "The code to be used in your site footer, before the closing body tag."
+msgstr "El código a usar en el pie de página de tu sitio, antes de la etiqueta de cierre de «body»."
+
+#: includes/settings.php:1011
+msgid "The text of the button to revoke the consent."
+msgstr "El texto del botón para revocar el consentimiento."
+
+#: includes/settings.php:1063
+msgid "Enable privacy policy link."
+msgstr "Activa el enlace a la política de privacidad."
+
+#: includes/settings.php:1096
+msgid "Synchronize with WordPress Privacy Policy page."
+msgstr "Sincronizar con la página de política de privacidad de WordPress."
+
+#: includes/settings.php:1113
+msgid "Select the privacy policy link target."
+msgstr "Selecciona el destino del enlace de la política de privacidad."
+
+#: includes/settings.php:1280
+msgid "Enter additional button CSS classes separated by spaces."
+msgstr "Introduce las clases CSS adicionales para el botón, separadas por espacios."
+
+#: includes/settings.php:621
+msgid "Reloading"
+msgstr "Recargando"
+
+#: includes/settings.php:1032
+msgid "Enable to reload the page after the notice is accepted."
+msgstr "Actívalo para recargar la página después de que se acepte el aviso."
+
+#: includes/settings.php:620
+msgid "Script blocking"
+msgstr "Bloqueo de scripts"
+
+#: includes/settings.php:106
+msgid "Custom link"
+msgstr "Enlace personalizado"
+
+#: includes/settings.php:105
+msgid "Page link"
+msgstr "Enlace a página"
+
+#: includes/settings.php:117
+msgid "Text color"
+msgstr "Color del texto"
+
+#: includes/settings.php:119
+msgid "Bar color"
+msgstr "Color de la barra"
+
+#: includes/settings.php:126
+msgid "1 day"
+msgstr "1 día"
+
+#: includes/settings.php:127
+msgid "1 week"
+msgstr "1 semana"
+
+#: includes/consent-logs.php:130 includes/settings.php:128
+msgid "1 month"
+msgstr "1 mes"
+
+#: includes/consent-logs.php:132 includes/settings.php:129
+msgid "3 months"
+msgstr "3 meses"
+
+#: includes/consent-logs.php:134 includes/settings.php:130
+msgid "6 months"
+msgstr "6 meses"
+
+#: includes/consent-logs.php:136 includes/settings.php:131
+msgid "1 year"
+msgstr "1 año"
+
+#: includes/settings.php:132
+msgid "infinity"
+msgstr "Infinito"
+
+#: includes/settings.php:138
+msgid "Fade"
+msgstr "Desvanecer"
+
+#: includes/settings.php:139
+msgid "Slide"
+msgstr "Deslizar"
+
+#: includes/settings.php:143
+msgid "Header"
+msgstr "Cabecera"
+
+#: includes/settings.php:144
+msgid "Footer"
+msgstr "Pie de página"
+
+#: includes/settings.php:186
+msgid "We use cookies to ensure that we give you the best experience on our website. If you continue to use this site we will assume that you are happy with it."
+msgstr "Usamos cookies para asegurar que te damos la mejor experiencia en nuestra web. Si continúas usando este sitio, asumiremos que estás de acuerdo con ello."
+
+#: includes/settings.php:187
+msgid "Ok"
+msgstr "Aceptar"
+
+#: includes/settings.php:188
+msgid "No"
+msgstr "No"
+
+#: includes/dashboard.php:515 includes/settings.php:234
+#: includes/welcome.php:420
+msgid "Cookie Notice"
+msgstr "Cookie Notice"
+
+#: includes/settings.php:423
+msgid "Reset to defaults"
+msgstr "Restablecer los valores por defecto"
+
+#: includes/settings.php:113 includes/settings.php:615
+msgid "Message"
+msgstr "Mensaje"
+
+#: includes/settings.php:616
+msgid "Button text"
+msgstr "Texto del botón"
+
+#: includes/settings.php:622
+msgid "On scroll"
+msgstr "Al hacer scroll"
+
+#: includes/settings.php:627
+msgid "Script placement"
+msgstr "Ubicación del script"
+
+#: includes/settings.php:604 includes/settings.php:628
+msgid "Deactivation"
+msgstr "Desactivación"
+
+#: includes/settings.php:632
+msgid "Position"
+msgstr "Posición"
+
+#: includes/settings.php:633
+msgid "Animation"
+msgstr "Animación"
+
+#: includes/settings.php:634
+msgid "Colors"
+msgstr "Colores"
+
+#: includes/settings.php:1267
+msgid "Enable if you want all plugin data to be deleted on deactivation."
+msgstr "Actívalo si quieres que todos los datos del plugin sean borrados al desactivar."
+
+#: includes/settings.php:925
+msgid "Enter the cookie notice message."
+msgstr "Introduce el mensaje de aviso sobre cookies"
+
+#: includes/settings.php:953
+msgid "Enable to give to the user the possibility to refuse third party non functional cookies."
+msgstr "Actívalo para dar al usuario la posibilidad de rechazar las cookies no funcionales de terceros."
+
+#: includes/settings.php:991
+msgid "Enter non functional cookies Javascript code here (for e.g. Google Analitycs) to be used after the notice is accepted."
+msgstr "Introduce aquí el código JavaScript de las cookies no funcionales (por ejemplo, Google Analytics) que se usará después de que se acepte el aviso."
+
+#: includes/settings.php:1079
+msgid "-- select page --"
+msgstr "-- seleccionar página --"
+
+#: includes/settings.php:1090
+msgid "Select from one of your site's pages."
+msgstr "Selecciona una de las páginas de tu sitio."
+
+#: includes/settings.php:1103
+msgid "Enter the full URL starting with http(s)://"
+msgstr "Introduce la URL completa, comenzando por http(s)://"
+
+#: includes/settings.php:1186
+msgid "Select where all the plugin scripts should be placed."
+msgstr "Selecciona dónde se deben colocar todos los scripts de los plugins."
+
+#: includes/settings.php:1689
+msgid "Settings restored to defaults."
+msgstr "Ajustes restaurados a los valores por defecto."
+
+#: cookie-notice.php:1124 includes/settings.php:235 includes/settings.php:278
+msgid "Settings"
+msgstr "Ajustes"
+
+#: includes/settings.php:1783
+msgid "Are you sure you want to reset these settings to defaults?"
+msgstr "¿Seguro que quieres restablecer estos ajustes a los valores por defecto?"
+
+#: includes/settings.php:89 includes/welcome.php:497
+msgid "Top"
+msgstr "Arriba"
+
+#: includes/settings.php:90 includes/welcome.php:496
+msgid "Bottom"
+msgstr "Abajo"
+
+#: includes/settings.php:94 includes/settings.php:137
+msgid "None"
+msgstr "Ninguno"
